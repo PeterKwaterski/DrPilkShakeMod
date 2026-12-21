@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "A": {
-      "item": "minecraft:blue_ice"
-    },
-    "B": {
-      "item": "minecraft:milk_bucket"
-    }
+    "A": "minecraft:blue_ice",
+    "B": "minecraft:milk_bucket"
   },
   "pattern": [
     "AAA",

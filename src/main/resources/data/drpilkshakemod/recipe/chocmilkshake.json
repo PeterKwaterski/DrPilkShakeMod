@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "A": {
-      "item": "minecraft:blue_ice"
-    },
-    "B": {
-      "item": "minecraft:milk_bucket"
-    },
-    "C": {
-      "item": "drpilkshakemod:chocicecream"
-    },
-    "D": {
-      "item": "minecraft:sugar"
-    }
+    "A": "minecraft:blue_ice",
+    "B": "minecraft:milk_bucket",
+    "C": "drpilkshakemod:chocicecream",
+    "D": "minecraft:sugar"
   },
   "pattern": [
     "CAC",

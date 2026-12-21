@@ -2,18 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "A": {
-      "item": "minecraft:sugar"
-    },
-    "B": {
-      "item": "minecraft:wind_charge"
-    },
-    "C": {
-      "item": "drpilkshakemod:can"
-    },
+    "A": "minecraft:sugar",
+    "B": "minecraft:wind_charge",
+    "C": "drpilkshakemod:can",
     "D": {
-      "item": "minecraft:potion",
-      "nbt": "{Potion:\"drpilkshakemod:flatdrpepper\"}"
+      "type": "drpilkshakemod:potion",
+      "potion": "drpilkshakemod:flatdrpepper"
     }
   },
   "pattern": [

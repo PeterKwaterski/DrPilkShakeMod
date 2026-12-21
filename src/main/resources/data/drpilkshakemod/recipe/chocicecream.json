@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "A": {
-      "item": "minecraft:cocoa_beans"
-    },
-    "B": {
-      "item": "drpilkshakemod:icecream"
-    }
+    "A": "minecraft:cocoa_beans",
+    "B": "drpilkshakemod:icecream"
   },
   "pattern": [
     "AAA",

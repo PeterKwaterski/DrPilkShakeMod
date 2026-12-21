@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "A": {
-      "item": "drpilkshakemod:drpepper"
-    },
-    "B": {
-      "item": "minecraft:chocmilkshake"
-    }
+    "A": "drpilkshakemod:drpepper",
+    "B": "drpilkshakemod:chocmilkshake"
   },
   "pattern": [
     "AAA",

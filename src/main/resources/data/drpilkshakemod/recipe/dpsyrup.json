@@ -2,33 +2,15 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:shulker_shell"
-    },
-    {
-      "item": "minecraft:enchanted_golden_apple"
-    },
-    {
-      "item": "minecraft:dragon_egg"
-    },
-    {
-      "item": "minecraft:sugar"
-    },
-    {
-      "item": "minecraft:chorus_fruit"
-    },
-    {
-      "item": "minecraft:beacon"
-    },
-    {
-      "item": "minecraft:phantom_membrane"
-    },
-    {
-      "item": "minecraft:conduit"
-    },
-    {
-      "item": "minecraft:netherite_block"
-    }
+    "minecraft:shulker_shell",
+    "minecraft:enchanted_golden_apple",
+    "minecraft:dragon_egg",
+    "minecraft:sugar",
+    "minecraft:chorus_fruit",
+    "minecraft:beacon",
+    "minecraft:phantom_membrane",
+    "minecraft:conduit",
+    "minecraft:netherite_block"
   ],
   "result": {
     "count": 1,

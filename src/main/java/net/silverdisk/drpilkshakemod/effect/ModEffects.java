@@ -1,16 +1,12 @@
 package net.silverdisk.drpilkshakemod.effect;
 
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
-import net.minecraft.world.entity.ai.attributes.AttributeModifier;
-import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.eventbus.api.bus.BusGroup;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.silverdisk.drpilkshakemod.PilkshakeMod;
-import net.minecraft.world.entity.ai.attributes.Attributes;
-
 
 public class ModEffects {
     public static final DeferredRegister<MobEffect> MOB_EFFECTS =
@@ -20,7 +16,7 @@ public class ModEffects {
             () -> new RegPepperEffect(MobEffectCategory.HARMFUL, 0x553D2B));
 
 
-    public static void register(IEventBus eventBus) {
+    public static void register(BusGroup eventBus) {
         MOB_EFFECTS.register(eventBus);
     }
 
